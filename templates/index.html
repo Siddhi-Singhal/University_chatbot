@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MRIIRS Smart Campus Assistant</title>
+
+   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="chat-container">
+
+        <!-- HEADER -->
+        <header>
+            <div class="header-content">
+
+                <div class="university-icon">
+                    🎓
+                </div>
+
+                <div>
+                    <h1>MRIIRS Smart Campus Assistant</h1>
+
+                    <p>
+                        Manav Rachna International Institute
+                        of Research and Studies
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="status">
+                <span class="status-dot"></span>
+                Online Assistant
+            </div>
+        </header>
+
+
+        <!-- CHAT AREA -->
+        <div id="chat-box">
+
+            <div class="message bot welcome-message">
+
+                <div class="welcome-icon">🎓</div>
+
+                <div class="welcome-label">
+                    YOUR CAMPUS AI ASSISTANT
+                </div>
+
+                <h3>Welcome to MRIIRS! 👋</h3>
+
+                <p>
+                    Your smart companion for everything
+                    campus-related. I am here to make your
+                    university journey easier.
+                </p>
+
+                <p>
+                    Ask me about admissions, courses,
+                    examinations, student services and
+                    campus facilities.
+                </p>
+
+                <div class="welcome-note">
+                    ✨ How can I help you today?
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- QUICK QUESTIONS -->
+        <div class="suggestions">
+
+            <p>✨ QUICK QUESTIONS</p>
+
+            <button class="suggestion-btn">
+                What is MRIIRS?
+            </button>
+
+            <button class="suggestion-btn">
+                How can I apply for admission?
+            </button>
+
+            <button class="suggestion-btn">
+                Does MRIIRS provide transport?
+            </button>
+
+            <button class="suggestion-btn">
+                Where can I check examination details?
+            </button>
+
+        </div>
+
+
+        <!-- CLEAR CHAT BUTTON -->
+        <div class="chat-actions">
+
+            <button id="clear-chat-btn">
+                🗑 Clear Chat
+            </button>
+
+        </div>
+
+
+        <!-- MESSAGE INPUT -->
+        <div class="chat-input">
+
+            <input
+                type="text"
+                id="user-input"
+                placeholder="Ask me anything about MRIIRS..."
+                autocomplete="off"
+            >
+
+            <button id="send-btn">
+                Send ➤
+            </button>
+
+        </div>
+
+
+        <!-- FOOTER -->
+        <footer class="chat-footer">
+
+            <p>
+                Developed for MRIIRS | Smart Campus Assistant
+            </p>
+
+            <p>
+                Manav Rachna International Institute
+                of Research and Studies
+            </p>
+
+        </footer>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="/static/script.js"></script>
+
+</body>
+
+</html>
